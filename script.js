@@ -72,7 +72,7 @@ function validateConfirmPassword() {
   if (confirmPasswordInput.validity.valueMissing) {
     confirmPasswordInput.setCustomValidity("Please confirm your password.");
   } else if (confirmPasswordInput.value !== passwordInput.value) {
-    // Explicit check does it match the Password field?
+    // Explicit check does it match the Password field
     confirmPasswordInput.setCustomValidity("Passwords do not match.");
   } else {
     confirmPasswordInput.setCustomValidity("");
